@@ -5,8 +5,8 @@
       "registered": true,
       "registered_at": null,
       "name": "dika‼️",
-      "total_chat": 10743,
-      "last_chat": 1795906415114,
+      "total_chat": 10744,
+      "last_chat": 1795906448805,
       "uang": {
         "__bigint__": "5000"
       },
@@ -4114,12 +4114,13 @@
         "ta": 1,
         "disk": 3,
         "setwelcome": 1,
-        "ask": 2
+        "ask": 2,
+        "editalias": 1
       },
       "users": {
         "6283138226730@s.whatsapp.net": {
-          "count": 1186,
-          "last": 1795906415116
+          "count": 1187,
+          "last": 1795906448809
         },
         "6289526468474@s.whatsapp.net": {
           "count": 1,
@@ -4196,9 +4197,9 @@
       },
       "groups": {
         "120363402872389104@g.us": {
-          "count": 237,
-          "last": 1795906415116,
-          "chat": 298
+          "count": 238,
+          "last": 1795906448809,
+          "chat": 299
         },
         "120363429679202978@g.us": {
           "count": 3550,
@@ -4211,7 +4212,7 @@
           "chat": 327
         }
       },
-      "total_chat": 42837,
+      "total_chat": 42838,
       "since": 1791275792057
     },
     "squads": {},
@@ -4381,6 +4382,7 @@
     },
     "feature_access": {
       "setpack": "premium"
-    }
+    },
+    "command_aliases": {}
   }
 }
