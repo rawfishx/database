@@ -5,8 +5,8 @@
       "registered": true,
       "registered_at": null,
       "name": "dika‼️",
-      "total_chat": 10772,
-      "last_chat": 1796127371198,
+      "total_chat": 10773,
+      "last_chat": 1796127394110,
       "uang": {
         "__bigint__": "5000"
       },
@@ -3897,6 +3897,31 @@
       "limit": 15,
       "last_reset": "2026-12-01T22:39:32.470Z",
       "limit_reset_notified_at": 1796078372470
+    },
+    "6285655551095@s.whatsapp.net": {
+      "uid": 100043,
+      "name": "Player 1095",
+      "registered": true,
+      "registered_at": 1796127394110,
+      "joined_at": 1796127394110,
+      "role": "player",
+      "uang": {
+        "__bigint__": "5000"
+      },
+      "level": {
+        "__bigint__": "1"
+      },
+      "xp": {
+        "__bigint__": "0"
+      },
+      "limit": 15,
+      "limit_reset_at": 1796213794110,
+      "badges": [
+        "🪪 SAATAA Pioneer"
+      ],
+      "active_badge": "🪪 SAATAA Pioneer",
+      "achievements": [],
+      "auto_registered": true
     }
   },
   "global": {
@@ -4047,7 +4072,7 @@
       "176721009623291@lid": "62881037375767@s.whatsapp.net",
       "68698723348498@lid": "6283175823098@s.whatsapp.net"
     },
-    "last_uid": 100042,
+    "last_uid": 100043,
     "activity": {
       "commands": {
         "menu": 140,
@@ -4334,11 +4359,11 @@
         },
         "120363417468883104@g.us": {
           "count": 2,
-          "last": 1796127371203,
-          "chat": 4
+          "last": 1796127394110,
+          "chat": 5
         }
       },
-      "total_chat": 42920,
+      "total_chat": 42921,
       "since": 1791275792057
     },
     "squads": {},
