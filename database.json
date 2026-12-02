@@ -3914,7 +3914,7 @@
       "xp": {
         "__bigint__": "0"
       },
-      "limit": 7,
+      "limit": 5,
       "limit_reset_at": 1796213794110,
       "badges": [
         "🪪 SAATAA Pioneer"
@@ -3923,8 +3923,8 @@
       "achievements": [
         "mancing_1"
       ],
-      "total_chat": 34,
-      "last_chat": 1796176871355,
+      "total_chat": 36,
+      "last_chat": 1796177229091,
       "hutang": {
         "__bigint__": "0"
       },
@@ -3974,35 +3974,37 @@
       "last_reset": "2026-12-02T12:16:34.110Z",
       "fishing": {
         "level": 1,
-        "xp": 1,
+        "xp": 5,
         "money": 250,
-        "energy": 84,
+        "energy": 82,
         "maxEnergy": 100,
         "fish": {
-          "teri": 1
+          "teri": 1,
+          "mujair": 1
         },
         "items": {
-          "cacing": 8
+          "cacing": 7
         },
         "parts": {},
         "rod": "bambu",
-        "rodDur": 10,
+        "rodDur": 9,
         "location": "sungai",
-        "lastEnergy": 1796176856481,
+        "lastEnergy": 1796177216481,
         "limited": {},
-        "tokenSaataa": 2,
+        "tokenSaataa": 4,
         "stats": {
-          "catches": 1,
+          "catches": 2,
           "fails": 1,
           "sold": 0,
           "soldCoins": 0,
-          "tokenEarned": 2,
-          "failStreak": 1,
+          "tokenEarned": 4,
+          "failStreak": 0,
           "byRarity": {
-            "common": 1
+            "common": 2
           },
           "byFish": {
-            "teri": 1
+            "teri": 1,
+            "mujair": 1
           }
         },
         "fishRecords": [
@@ -4013,6 +4015,14 @@
             "mutationId": null,
             "priceMultiplier": 1,
             "at": 1796176856482
+          },
+          {
+            "id": "mujair",
+            "weight": 9.71,
+            "genetic": null,
+            "mutationId": null,
+            "priceMultiplier": 1,
+            "at": 1796177223093
           }
         ],
         "story": {
@@ -4483,7 +4493,7 @@
         "qris": 1,
         "allin": 1,
         "playselect": 568,
-        "mancing": 170,
+        "mancing": 171,
         "tebakkimia": 2,
         "tokoikan": 61,
         "cek": 11,
@@ -4658,8 +4668,8 @@
           "last": 1795646991341
         },
         "6285655551095@s.whatsapp.net": {
-          "count": 11,
-          "last": 1796176871358
+          "count": 12,
+          "last": 1796177223092
         }
       },
       "groups": {
@@ -4679,12 +4689,12 @@
           "chat": 330
         },
         "120363417468883104@g.us": {
-          "count": 13,
-          "last": 1796176871358,
-          "chat": 82
+          "count": 14,
+          "last": 1796177229091,
+          "chat": 84
         }
       },
-      "total_chat": 43005,
+      "total_chat": 43007,
       "since": 1791275792057
     },
     "squads": {},
