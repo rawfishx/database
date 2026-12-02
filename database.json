@@ -3914,15 +3914,17 @@
       "xp": {
         "__bigint__": "0"
       },
-      "limit": 9,
+      "limit": 8,
       "limit_reset_at": 1796213794110,
       "badges": [
         "🪪 SAATAA Pioneer"
       ],
       "active_badge": "🪪 SAATAA Pioneer",
-      "achievements": [],
-      "total_chat": 32,
-      "last_chat": 1796176841540,
+      "achievements": [
+        "mancing_1"
+      ],
+      "total_chat": 33,
+      "last_chat": 1796176856476,
       "hutang": {
         "__bigint__": "0"
       },
@@ -3969,7 +3971,56 @@
       "profil_lengkap": false,
       "isPremium": false,
       "premium_until": 0,
-      "last_reset": "2026-12-02T12:16:34.110Z"
+      "last_reset": "2026-12-02T12:16:34.110Z",
+      "fishing": {
+        "level": 1,
+        "xp": 1,
+        "money": 250,
+        "energy": 92,
+        "maxEnergy": 100,
+        "fish": {
+          "teri": 1
+        },
+        "items": {
+          "cacing": 9
+        },
+        "parts": {},
+        "rod": "bambu",
+        "rodDur": 11,
+        "location": "sungai",
+        "lastEnergy": 1796176856481,
+        "limited": {},
+        "tokenSaataa": 2,
+        "stats": {
+          "catches": 1,
+          "fails": 0,
+          "sold": 0,
+          "soldCoins": 0,
+          "tokenEarned": 2,
+          "failStreak": 0,
+          "byRarity": {
+            "common": 1
+          },
+          "byFish": {
+            "teri": 1
+          }
+        },
+        "fishRecords": [
+          {
+            "id": "teri",
+            "weight": 4.15,
+            "genetic": null,
+            "mutationId": null,
+            "priceMultiplier": 1,
+            "at": 1796176856482
+          }
+        ],
+        "story": {
+          "done": {},
+          "debt": 0,
+          "debtNpc": ""
+        }
+      }
     },
     "6281563426380@s.whatsapp.net": {
       "uid": 100044,
@@ -4432,7 +4483,7 @@
         "qris": 1,
         "allin": 1,
         "playselect": 568,
-        "mancing": 168,
+        "mancing": 169,
         "tebakkimia": 2,
         "tokoikan": 61,
         "cek": 11,
@@ -4607,8 +4658,8 @@
           "last": 1795646991341
         },
         "6285655551095@s.whatsapp.net": {
-          "count": 9,
-          "last": 1796176841542
+          "count": 10,
+          "last": 1796176856478
         }
       },
       "groups": {
@@ -4628,12 +4679,12 @@
           "chat": 330
         },
         "120363417468883104@g.us": {
-          "count": 11,
-          "last": 1796176841542,
-          "chat": 80
+          "count": 12,
+          "last": 1796176856478,
+          "chat": 81
         }
       },
-      "total_chat": 43003,
+      "total_chat": 43004,
       "since": 1791275792057
     },
     "squads": {},
@@ -4726,14 +4777,14 @@
       }
     },
     "fishingWeather": {
-      "id": "berkabut",
-      "name": "Berkabut",
-      "luck": 0.08,
-      "weight": 0.96,
-      "desc": "Peluang ikan langka sedikit naik."
+      "id": "badai",
+      "name": "Badai",
+      "luck": 0.12,
+      "weight": 1.2,
+      "desc": "Tarikan kuat, ikan bisa lebih berat."
     },
-    "fishingWeatherId": "berkabut",
-    "fishingWeatherAt": 1795828342827,
+    "fishingWeatherId": "badai",
+    "fishingWeatherAt": 1796175742827,
     "menuChannelJid": "120363413789496801@newsletter",
     "menuChannelName": "IZIN TAMPIL BOSHKU",
     "menuChannelUrl": "https://whatsapp.com/channel/0029VbENfBn77qVYumGZnS2D",
