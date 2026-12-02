@@ -4394,6 +4394,78 @@
       "limit_reset_at": 1796306816227,
       "limit": 15,
       "last_reset": "2026-12-03T14:06:56.227Z"
+    },
+    "6283184939215@s.whatsapp.net": {
+      "uid": 100049,
+      "registered": true,
+      "registered_at": null,
+      "name": "hesti",
+      "total_chat": 1,
+      "last_chat": 1796220603188,
+      "uang": {
+        "__bigint__": "5000"
+      },
+      "level": {
+        "__bigint__": "1"
+      },
+      "xp": {
+        "__bigint__": "0"
+      },
+      "hutang": {
+        "__bigint__": "0"
+      },
+      "role": "player",
+      "status_hubungan": "lajang",
+      "point_asmara": 0,
+      "status_profil": "Saya menggunakan SAATAA ANDAGII",
+      "location": "Belum diatur",
+      "badges": [
+        "🪪 SAATAA Pioneer"
+      ],
+      "active_badge": "🪪 SAATAA Pioneer",
+      "cd": {},
+      "anak": [],
+      "invest": {},
+      "blacklist_karakter": [],
+      "distrik": "Awal",
+      "gender": "Belum diatur",
+      "exp_multiplier": 1,
+      "exp_buff_until": 0,
+      "banned_until": 0,
+      "joined_at": 1796220603188,
+      "kehamilan": {
+        "status": false,
+        "waktu_mulai": 0
+      },
+      "afk_time": 0,
+      "energi": 100,
+      "inventory": {},
+      "pinjol": {
+        "amount": {
+          "__bigint__": "0"
+        },
+        "due_time": 0
+      },
+      "fishing_gear": {
+        "active_bait": null,
+        "bait_uses": 0,
+        "bait_max": 0,
+        "active_rod": null,
+        "rod_uses": 0,
+        "rod_max": 0
+      },
+      "hubungan_sosial": {
+        "saudara": [],
+        "sahabat": [],
+        "teman_dekat": []
+      },
+      "pending_relasi": {},
+      "profil_lengkap": false,
+      "isPremium": false,
+      "premium_until": 0,
+      "limit_reset_at": 1796307003189,
+      "limit": 15,
+      "last_reset": "2026-12-03T14:10:03.189Z"
     }
   },
   "global": {
@@ -4546,7 +4618,7 @@
       "23278974406841@lid": "6283824953390@s.whatsapp.net",
       "36228804153354@lid": "6283184939215@s.whatsapp.net"
     },
-    "last_uid": 100048,
+    "last_uid": 100049,
     "activity": {
       "commands": {
         "menu": 149,
@@ -4848,11 +4920,11 @@
         },
         "120363417468883104@g.us": {
           "count": 20,
-          "last": 1796220416227,
-          "chat": 120
+          "last": 1796220603188,
+          "chat": 121
         }
       },
-      "total_chat": 43072,
+      "total_chat": 43073,
       "since": 1791275792057
     },
     "squads": {},
