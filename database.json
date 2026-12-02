@@ -1823,81 +1823,6 @@
       "limit": 15,
       "last_reset": "2026-10-12T16:51:55.736Z"
     },
-    "23278974406841@lid": {
-      "uid": 100015,
-      "registered": true,
-      "registered_at": null,
-      "name": "法迪勒",
-      "total_chat": 18,
-      "last_chat": 1795616902248,
-      "uang": {
-        "__bigint__": "5000"
-      },
-      "level": {
-        "__bigint__": "1"
-      },
-      "xp": {
-        "__bigint__": "0"
-      },
-      "hutang": {
-        "__bigint__": "0"
-      },
-      "role": "player",
-      "status_hubungan": "lajang",
-      "point_asmara": 0,
-      "status_profil": "Saya menggunakan SAATAA ANDAGII",
-      "location": "Belum diatur",
-      "badges": [
-        "🪪 SAATAA Pioneer"
-      ],
-      "active_badge": "🪪 SAATAA Pioneer",
-      "frames": [],
-      "active_frame": null,
-      "cd": {},
-      "anak": [],
-      "invest": {},
-      "blacklist_karakter": [],
-      "distrik": "Awal",
-      "gender": "Belum diatur",
-      "exp_multiplier": 1,
-      "exp_buff_until": 0,
-      "banned_until": 0,
-      "joined_at": 1791595770715,
-      "kehamilan": {
-        "status": false,
-        "waktu_mulai": 0
-      },
-      "afk_time": 0,
-      "energi": 100,
-      "inventory": {},
-      "pinjol": {
-        "amount": {
-          "__bigint__": "0"
-        },
-        "due_time": 0
-      },
-      "fishing_gear": {
-        "active_bait": null,
-        "bait_uses": 0,
-        "bait_max": 0,
-        "active_rod": null,
-        "rod_uses": 0,
-        "rod_max": 0
-      },
-      "squad_id": null,
-      "hubungan_sosial": {
-        "saudara": [],
-        "sahabat": [],
-        "teman_dekat": []
-      },
-      "pending_relasi": {},
-      "profil_lengkap": false,
-      "isPremium": false,
-      "premium_until": 0,
-      "limit_reset_at": 1795661147517,
-      "limit": 15,
-      "last_reset": "2026-11-26T02:45:47.517Z"
-    },
     "6281959150453@s.whatsapp.net": {
       "uid": 100016,
       "registered": true,
@@ -4247,6 +4172,81 @@
       "limit_reset_at": 1796253260666,
       "limit": 15,
       "last_reset": "2026-12-02T23:14:20.666Z"
+    },
+    "6283824953390@s.whatsapp.net": {
+      "uid": 100015,
+      "registered": true,
+      "registered_at": null,
+      "name": "法迪勒",
+      "total_chat": 19,
+      "last_chat": 1796198134334,
+      "uang": {
+        "__bigint__": "5000"
+      },
+      "level": {
+        "__bigint__": "1"
+      },
+      "xp": {
+        "__bigint__": "0"
+      },
+      "hutang": {
+        "__bigint__": "0"
+      },
+      "role": "player",
+      "status_hubungan": "lajang",
+      "point_asmara": 0,
+      "status_profil": "Saya menggunakan SAATAA ANDAGII",
+      "location": "Belum diatur",
+      "badges": [
+        "🪪 SAATAA Pioneer"
+      ],
+      "active_badge": "🪪 SAATAA Pioneer",
+      "frames": [],
+      "active_frame": null,
+      "cd": {},
+      "anak": [],
+      "invest": {},
+      "blacklist_karakter": [],
+      "distrik": "Awal",
+      "gender": "Belum diatur",
+      "exp_multiplier": 1,
+      "exp_buff_until": 0,
+      "banned_until": 0,
+      "joined_at": 1791595770715,
+      "kehamilan": {
+        "status": false,
+        "waktu_mulai": 0
+      },
+      "afk_time": 0,
+      "energi": 100,
+      "inventory": {},
+      "pinjol": {
+        "amount": {
+          "__bigint__": "0"
+        },
+        "due_time": 0
+      },
+      "fishing_gear": {
+        "active_bait": null,
+        "bait_uses": 0,
+        "bait_max": 0,
+        "active_rod": null,
+        "rod_uses": 0,
+        "rod_max": 0
+      },
+      "squad_id": null,
+      "hubungan_sosial": {
+        "saudara": [],
+        "sahabat": [],
+        "teman_dekat": []
+      },
+      "pending_relasi": {},
+      "profil_lengkap": false,
+      "isPremium": false,
+      "premium_until": 0,
+      "limit_reset_at": 1796284534334,
+      "limit": 14,
+      "last_reset": "2026-12-03T07:55:34.334Z"
     }
   },
   "global": {
@@ -4395,7 +4395,8 @@
       "29640156545040@lid": "6285185130294@s.whatsapp.net",
       "33106228678857@lid": "6282197169065@s.whatsapp.net",
       "176721009623291@lid": "62881037375767@s.whatsapp.net",
-      "68698723348498@lid": "6283175823098@s.whatsapp.net"
+      "68698723348498@lid": "6283175823098@s.whatsapp.net",
+      "23278974406841@lid": "6283824953390@s.whatsapp.net"
     },
     "last_uid": 100046,
     "activity": {
@@ -4577,7 +4578,7 @@
         "pass": 1,
         "premiumplus": 1,
         "timer": 1,
-        "sa": 7,
+        "sa": 8,
         "tovideo": 1,
         "!am": 1,
         "ta": 1,
@@ -4670,6 +4671,10 @@
         "6285655551095@s.whatsapp.net": {
           "count": 13,
           "last": 1796177313834
+        },
+        "6283824953390@s.whatsapp.net": {
+          "count": 1,
+          "last": 1796198134337
         }
       },
       "groups": {
@@ -4694,7 +4699,7 @@
           "chat": 89
         }
       },
-      "total_chat": 43016,
+      "total_chat": 43017,
       "since": 1791275792057
     },
     "squads": {},
