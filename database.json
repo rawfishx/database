@@ -3839,7 +3839,7 @@
       "xp": {
         "__bigint__": "0"
       },
-      "limit": 14,
+      "limit": 11,
       "limit_reset_at": 1796300213653,
       "badges": [
         "🪪 SAATAA Pioneer"
@@ -3848,8 +3848,8 @@
       "achievements": [
         "mancing_1"
       ],
-      "total_chat": 58,
-      "last_chat": 1796227646846,
+      "total_chat": 63,
+      "last_chat": 1796227713243,
       "hutang": {
         "__bigint__": "0"
       },
@@ -3899,37 +3899,41 @@
       "last_reset": "2026-12-03T12:16:53.653Z",
       "fishing": {
         "level": 1,
-        "xp": 5,
+        "xp": 23,
         "money": 250,
-        "energy": 83,
+        "energy": 44,
         "maxEnergy": 100,
         "fish": {
           "teri": 1,
-          "mujair": 1
+          "mujair": 3,
+          "lele": 1,
+          "nila": 3
         },
         "items": {
-          "cacing": 7
+          "cacing": 0
         },
         "parts": {},
         "rod": "bambu",
-        "rodDur": 9,
+        "rodDur": 2,
         "location": "sungai",
-        "lastEnergy": 1796177276481,
+        "lastEnergy": 1796227676481,
         "limited": {},
-        "tokenSaataa": 4,
+        "tokenSaataa": 16,
         "stats": {
-          "catches": 2,
-          "fails": 1,
+          "catches": 8,
+          "fails": 2,
           "sold": 0,
           "soldCoins": 0,
-          "tokenEarned": 4,
+          "tokenEarned": 16,
           "failStreak": 0,
           "byRarity": {
-            "common": 2
+            "common": 8
           },
           "byFish": {
             "teri": 1,
-            "mujair": 1
+            "mujair": 3,
+            "lele": 1,
+            "nila": 3
           }
         },
         "fishRecords": [
@@ -3948,6 +3952,54 @@
             "mutationId": null,
             "priceMultiplier": 1,
             "at": 1796177223093
+          },
+          {
+            "id": "lele",
+            "weight": 1.91,
+            "genetic": null,
+            "mutationId": null,
+            "priceMultiplier": 1,
+            "at": 1796227713249
+          },
+          {
+            "id": "nila",
+            "weight": 7.07,
+            "genetic": null,
+            "mutationId": null,
+            "priceMultiplier": 1,
+            "at": 1796227713250
+          },
+          {
+            "id": "nila",
+            "weight": 15.38,
+            "genetic": "Bertulang Padat",
+            "mutationId": "tulang_padat",
+            "priceMultiplier": 1.15,
+            "at": 1796227713250
+          },
+          {
+            "id": "nila",
+            "weight": 16.22,
+            "genetic": "Bertulang Padat",
+            "mutationId": "tulang_padat",
+            "priceMultiplier": 1.15,
+            "at": 1796227713251
+          },
+          {
+            "id": "mujair",
+            "weight": 2.23,
+            "genetic": null,
+            "mutationId": null,
+            "priceMultiplier": 1,
+            "at": 1796227713251
+          },
+          {
+            "id": "mujair",
+            "weight": 6.51,
+            "genetic": "Bersisik Emas",
+            "mutationId": "sisik_emas",
+            "priceMultiplier": 1.7,
+            "at": 1796227713251
           }
         ],
         "story": {
@@ -4621,7 +4673,7 @@
     "last_uid": 100049,
     "activity": {
       "commands": {
-        "menu": 149,
+        "menu": 150,
         "menuowner": 5,
         "claimowner": 1,
         "api": 11,
@@ -4811,7 +4863,8 @@
         "close": 1,
         "open": 1,
         "add": 1,
-        "kick": 1
+        "kick": 1,
+        "all": 1
       },
       "users": {
         "6283138226730@s.whatsapp.net": {
@@ -4891,8 +4944,8 @@
           "last": 1795646991341
         },
         "6285655551095@s.whatsapp.net": {
-          "count": 17,
-          "last": 1796227639986
+          "count": 19,
+          "last": 1796227713244
         },
         "6283824953390@s.whatsapp.net": {
           "count": 4,
@@ -4920,12 +4973,12 @@
           "chat": 334
         },
         "120363417468883104@g.us": {
-          "count": 21,
-          "last": 1796227646846,
-          "chat": 125
+          "count": 23,
+          "last": 1796227713244,
+          "chat": 130
         }
       },
-      "total_chat": 43077,
+      "total_chat": 43082,
       "since": 1791275792057
     },
     "squads": {},
@@ -5025,7 +5078,7 @@
       "desc": "Tarikan kuat, ikan bisa lebih berat."
     },
     "fishingWeatherId": "badai",
-    "fishingWeatherAt": 1796175742827,
+    "fishingWeatherAt": 1796226142827,
     "menuChannelJid": "120363413789496801@newsletter",
     "menuChannelName": "IZIN TAMPIL BOSHKU",
     "menuChannelUrl": "https://whatsapp.com/channel/0029VbENfBn77qVYumGZnS2D",
