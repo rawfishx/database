@@ -3845,7 +3845,7 @@
       "xp": {
         "__bigint__": "0"
       },
-      "limit": 3,
+      "limit": 1,
       "limit_reset_at": 1796300213653,
       "badges": [
         "🪪 SAATAA Pioneer"
@@ -3854,8 +3854,8 @@
       "achievements": [
         "mancing_1"
       ],
-      "total_chat": 76,
-      "last_chat": 1796264126467,
+      "total_chat": 78,
+      "last_chat": 1796264187955,
       "hutang": {
         "__bigint__": "0"
       },
@@ -4596,6 +4596,56 @@
       "limit_reset_at": 1796341717978,
       "limit": 15,
       "last_reset": "2026-12-03T23:48:37.978Z"
+    },
+    "6288279086107@s.whatsapp.net": {
+      "uid": 100051,
+      "name": "Player 6107",
+      "registered": true,
+      "registered_at": 1796264176694,
+      "joined_at": 1796264176694,
+      "role": "player",
+      "uang": {
+        "__bigint__": "5000"
+      },
+      "level": {
+        "__bigint__": "1"
+      },
+      "xp": {
+        "__bigint__": "0"
+      },
+      "limit": 15,
+      "limit_reset_at": 1796350576694,
+      "badges": [
+        "🪪 SAATAA Pioneer"
+      ],
+      "active_badge": "🪪 SAATAA Pioneer",
+      "achievements": [],
+      "auto_registered": true
+    },
+    "6285196733267@s.whatsapp.net": {
+      "uid": 100052,
+      "name": "Player 3267",
+      "registered": true,
+      "registered_at": 1796264187955,
+      "joined_at": 1796264187955,
+      "role": "player",
+      "uang": {
+        "__bigint__": "5000"
+      },
+      "level": {
+        "__bigint__": "1"
+      },
+      "xp": {
+        "__bigint__": "0"
+      },
+      "limit": 15,
+      "limit_reset_at": 1796350587955,
+      "badges": [
+        "🪪 SAATAA Pioneer"
+      ],
+      "active_badge": "🪪 SAATAA Pioneer",
+      "achievements": [],
+      "auto_registered": true
     }
   },
   "global": {
@@ -4748,7 +4798,7 @@
       "23278974406841@lid": "6283824953390@s.whatsapp.net",
       "36228804153354@lid": "6283184939215@s.whatsapp.net"
     },
-    "last_uid": 100050,
+    "last_uid": 100052,
     "activity": {
       "commands": {
         "menu": 152,
@@ -4941,7 +4991,7 @@
         "close": 2,
         "open": 3,
         "add": 1,
-        "kick": 3,
+        "kick": 5,
         "all": 2,
         "getchat": 3,
         "setpass": 2,
@@ -5025,8 +5075,8 @@
           "last": 1795646991341
         },
         "6285655551095@s.whatsapp.net": {
-          "count": 26,
-          "last": 1796264126469
+          "count": 28,
+          "last": 1796264187957
         },
         "6283824953390@s.whatsapp.net": {
           "count": 4,
@@ -5054,12 +5104,12 @@
           "chat": 334
         },
         "120363417468883104@g.us": {
-          "count": 37,
-          "last": 1796264153965,
-          "chat": 159
+          "count": 39,
+          "last": 1796264187957,
+          "chat": 161
         }
       },
-      "total_chat": 43125,
+      "total_chat": 43127,
       "since": 1791275792057
     },
     "squads": {},
