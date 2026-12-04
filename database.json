@@ -3822,7 +3822,7 @@
       "xp": {
         "__bigint__": "0"
       },
-      "limit": 11,
+      "limit": 10,
       "limit_reset_at": 1796386716159,
       "badges": [
         "🪪 SAATAA Pioneer"
@@ -3831,8 +3831,8 @@
       "achievements": [
         "mancing_1"
       ],
-      "total_chat": 91,
-      "last_chat": 1796358033865,
+      "total_chat": 92,
+      "last_chat": 1796358063732,
       "hutang": {
         "__bigint__": "0"
       },
@@ -3883,7 +3883,7 @@
       "fishing": {
         "level": 1,
         "xp": 23,
-        "money": 150,
+        "money": 110,
         "energy": 100,
         "maxEnergy": 100,
         "fish": {
@@ -3896,11 +3896,13 @@
           "cacing": 0,
           "pelet": 5
         },
-        "parts": {},
+        "parts": {
+          "serat": 1
+        },
         "rod": "bambu",
         "rodDur": 2,
         "location": "sungai",
-        "lastEnergy": 1796357996481,
+        "lastEnergy": 1796358056481,
         "limited": {},
         "tokenSaataa": 16,
         "stats": {
@@ -5068,7 +5070,7 @@
         "m": 22,
         "buat": 1,
         "cekinv": 2,
-        "beli": 65,
+        "beli": 66,
         "tes": 3,
         "setch": 2,
         "aidm": 1,
@@ -5225,8 +5227,8 @@
           "last": 1795646991341
         },
         "6285655551095@s.whatsapp.net": {
-          "count": 32,
-          "last": 1796358033866
+          "count": 33,
+          "last": 1796358063734
         },
         "6283824953390@s.whatsapp.net": {
           "count": 11,
@@ -5254,12 +5256,12 @@
           "chat": 334
         },
         "120363417468883104@g.us": {
-          "count": 43,
-          "last": 1796358033866,
-          "chat": 187
+          "count": 44,
+          "last": 1796358063734,
+          "chat": 188
         }
       },
-      "total_chat": 43320,
+      "total_chat": 43321,
       "since": 1791275792057
     },
     "squads": {},
