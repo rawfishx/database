@@ -3822,7 +3822,7 @@
       "xp": {
         "__bigint__": "0"
       },
-      "limit": 9,
+      "limit": 6,
       "limit_reset_at": 1796386716159,
       "badges": [
         "🪪 SAATAA Pioneer"
@@ -3831,8 +3831,8 @@
       "achievements": [
         "mancing_1"
       ],
-      "total_chat": 93,
-      "last_chat": 1796358074167,
+      "total_chat": 96,
+      "last_chat": 1796358124227,
       "hutang": {
         "__bigint__": "0"
       },
@@ -3882,41 +3882,41 @@
       "last_reset": "2026-12-04T12:18:36.159Z",
       "fishing": {
         "level": 1,
-        "xp": 23,
-        "money": 110,
-        "energy": 100,
+        "xp": 25,
+        "money": 80,
+        "energy": 84,
         "maxEnergy": 100,
         "fish": {
-          "teri": 1,
+          "teri": 3,
           "mujair": 3,
           "lele": 1,
           "nila": 3
         },
         "items": {
           "cacing": 0,
-          "pelet": 5
+          "pelet": 3
         },
         "parts": {
           "serat": 1
         },
         "rod": "bambu",
-        "rodDur": 2,
+        "rodDur": 0,
         "location": "sungai",
         "lastEnergy": 1796358056481,
         "limited": {},
-        "tokenSaataa": 16,
+        "tokenSaataa": 20,
         "stats": {
-          "catches": 8,
+          "catches": 10,
           "fails": 2,
           "sold": 0,
           "soldCoins": 0,
-          "tokenEarned": 16,
+          "tokenEarned": 20,
           "failStreak": 0,
           "byRarity": {
-            "common": 8
+            "common": 10
           },
           "byFish": {
-            "teri": 1,
+            "teri": 3,
             "mujair": 3,
             "lele": 1,
             "nila": 3
@@ -3986,12 +3986,30 @@
             "mutationId": "sisik_emas",
             "priceMultiplier": 1.7,
             "at": 1796227713251
+          },
+          {
+            "id": "teri",
+            "weight": 1.98,
+            "genetic": null,
+            "mutationId": null,
+            "priceMultiplier": 1,
+            "at": 1796358097716
+          },
+          {
+            "id": "teri",
+            "weight": 3.3,
+            "genetic": null,
+            "mutationId": null,
+            "priceMultiplier": 1,
+            "at": 1796358110728
           }
         ],
         "story": {
-          "done": {},
+          "done": {
+            "joko_bantuan": 1796358097717
+          },
           "debt": 0,
-          "debtNpc": ""
+          "debtNpc": "Paman Joko"
         }
       }
     },
@@ -5044,7 +5062,7 @@
         "qris": 1,
         "allin": 1,
         "playselect": 573,
-        "mancing": 174,
+        "mancing": 176,
         "tebakkimia": 2,
         "tokoikan": 62,
         "cek": 11,
@@ -5147,7 +5165,8 @@
         "setpass": 2,
         "clearchat": 2,
         "swm": 1,
-        "settheme": 1
+        "settheme": 1,
+        "bayarutang": 1
       },
       "users": {
         "6283138226730@s.whatsapp.net": {
@@ -5227,8 +5246,8 @@
           "last": 1795646991341
         },
         "6285655551095@s.whatsapp.net": {
-          "count": 34,
-          "last": 1796358074171
+          "count": 37,
+          "last": 1796358124229
         },
         "6283824953390@s.whatsapp.net": {
           "count": 11,
@@ -5256,12 +5275,12 @@
           "chat": 334
         },
         "120363417468883104@g.us": {
-          "count": 45,
-          "last": 1796358074171,
-          "chat": 189
+          "count": 48,
+          "last": 1796358124229,
+          "chat": 192
         }
       },
-      "total_chat": 43323,
+      "total_chat": 43326,
       "since": 1791275792057
     },
     "squads": {},
@@ -5361,7 +5380,7 @@
       "desc": "Cuaca normal."
     },
     "fishingWeatherId": "cerah",
-    "fishingWeatherAt": 1796263942827,
+    "fishingWeatherAt": 1796357542827,
     "menuChannelJid": "120363413789496801@newsletter",
     "menuChannelName": "IZIN TAMPIL BOSHKU",
     "menuChannelUrl": "https://whatsapp.com/channel/0029VbENfBn77qVYumGZnS2D",
