@@ -3822,7 +3822,7 @@
       "xp": {
         "__bigint__": "0"
       },
-      "limit": 5,
+      "limit": 1,
       "limit_reset_at": 1796386716159,
       "badges": [
         "🪪 SAATAA Pioneer"
@@ -3831,8 +3831,8 @@
       "achievements": [
         "mancing_1"
       ],
-      "total_chat": 97,
-      "last_chat": 1796358133103,
+      "total_chat": 101,
+      "last_chat": 1796358182694,
       "hutang": {
         "__bigint__": "0"
       },
@@ -3882,128 +3882,47 @@
       "last_reset": "2026-12-04T12:18:36.159Z",
       "fishing": {
         "level": 1,
-        "xp": 25,
-        "money": 80,
-        "energy": 85,
+        "xp": 60,
+        "money": 1801,
+        "energy": 78,
         "maxEnergy": 100,
         "fish": {
-          "teri": 3,
-          "mujair": 3,
-          "lele": 1,
-          "nila": 3
+          "teri": 0,
+          "mujair": 0,
+          "lele": 0,
+          "nila": 0
         },
         "items": {
           "cacing": 0,
-          "pelet": 3
+          "pelet": 2
         },
         "parts": {
           "serat": 1
         },
         "rod": "bambu",
-        "rodDur": 0,
+        "rodDur": 11,
         "location": "sungai",
-        "lastEnergy": 1796358116481,
+        "lastEnergy": 1796358176481,
         "limited": {},
-        "tokenSaataa": 20,
+        "tokenSaataa": 22,
         "stats": {
-          "catches": 10,
+          "catches": 11,
           "fails": 2,
-          "sold": 0,
-          "soldCoins": 0,
-          "tokenEarned": 20,
+          "sold": 11,
+          "soldCoins": 1721,
+          "tokenEarned": 22,
           "failStreak": 0,
           "byRarity": {
-            "common": 10
+            "common": 11
           },
           "byFish": {
             "teri": 3,
             "mujair": 3,
             "lele": 1,
-            "nila": 3
+            "nila": 4
           }
         },
-        "fishRecords": [
-          {
-            "id": "teri",
-            "weight": 4.15,
-            "genetic": null,
-            "mutationId": null,
-            "priceMultiplier": 1,
-            "at": 1796176856482
-          },
-          {
-            "id": "mujair",
-            "weight": 9.71,
-            "genetic": null,
-            "mutationId": null,
-            "priceMultiplier": 1,
-            "at": 1796177223093
-          },
-          {
-            "id": "lele",
-            "weight": 1.91,
-            "genetic": null,
-            "mutationId": null,
-            "priceMultiplier": 1,
-            "at": 1796227713249
-          },
-          {
-            "id": "nila",
-            "weight": 7.07,
-            "genetic": null,
-            "mutationId": null,
-            "priceMultiplier": 1,
-            "at": 1796227713250
-          },
-          {
-            "id": "nila",
-            "weight": 15.38,
-            "genetic": "Bertulang Padat",
-            "mutationId": "tulang_padat",
-            "priceMultiplier": 1.15,
-            "at": 1796227713250
-          },
-          {
-            "id": "nila",
-            "weight": 16.22,
-            "genetic": "Bertulang Padat",
-            "mutationId": "tulang_padat",
-            "priceMultiplier": 1.15,
-            "at": 1796227713251
-          },
-          {
-            "id": "mujair",
-            "weight": 2.23,
-            "genetic": null,
-            "mutationId": null,
-            "priceMultiplier": 1,
-            "at": 1796227713251
-          },
-          {
-            "id": "mujair",
-            "weight": 6.51,
-            "genetic": "Bersisik Emas",
-            "mutationId": "sisik_emas",
-            "priceMultiplier": 1.7,
-            "at": 1796227713251
-          },
-          {
-            "id": "teri",
-            "weight": 1.98,
-            "genetic": null,
-            "mutationId": null,
-            "priceMultiplier": 1,
-            "at": 1796358097716
-          },
-          {
-            "id": "teri",
-            "weight": 3.3,
-            "genetic": null,
-            "mutationId": null,
-            "priceMultiplier": 1,
-            "at": 1796358110728
-          }
-        ],
+        "fishRecords": [],
         "story": {
           "done": {
             "joko_bantuan": 1796358097717
@@ -5062,14 +4981,14 @@
         "qris": 1,
         "allin": 1,
         "playselect": 573,
-        "mancing": 177,
+        "mancing": 178,
         "tebakkimia": 2,
         "tokoikan": 62,
         "cek": 11,
         "setnama": 2,
         "nowplaying": 3,
         "rakit": 1,
-        "jualikan": 11,
+        "jualikan": 13,
         "ytmp4": 7,
         "allmenu": 5,
         "character": 1,
@@ -5088,7 +5007,7 @@
         "m": 22,
         "buat": 2,
         "cekinv": 2,
-        "beli": 66,
+        "beli": 67,
         "tes": 3,
         "setch": 2,
         "aidm": 1,
@@ -5246,8 +5165,8 @@
           "last": 1795646991341
         },
         "6285655551095@s.whatsapp.net": {
-          "count": 38,
-          "last": 1796358133107
+          "count": 42,
+          "last": 1796358182695
         },
         "6283824953390@s.whatsapp.net": {
           "count": 11,
@@ -5275,12 +5194,12 @@
           "chat": 334
         },
         "120363417468883104@g.us": {
-          "count": 49,
-          "last": 1796358133107,
-          "chat": 193
+          "count": 53,
+          "last": 1796358182695,
+          "chat": 197
         }
       },
-      "total_chat": 43327,
+      "total_chat": 43331,
       "since": 1791275792057
     },
     "squads": {},
