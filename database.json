@@ -3822,7 +3822,7 @@
       "xp": {
         "__bigint__": "0"
       },
-      "limit": 1,
+      "limit": 0,
       "limit_reset_at": 1796386716159,
       "badges": [
         "🪪 SAATAA Pioneer"
@@ -3831,8 +3831,8 @@
       "achievements": [
         "mancing_1"
       ],
-      "total_chat": 101,
-      "last_chat": 1796358182694,
+      "total_chat": 102,
+      "last_chat": 1796358190247,
       "hutang": {
         "__bigint__": "0"
       },
@@ -3882,47 +3882,56 @@
       "last_reset": "2026-12-04T12:18:36.159Z",
       "fishing": {
         "level": 1,
-        "xp": 60,
+        "xp": 61,
         "money": 1801,
-        "energy": 78,
+        "energy": 70,
         "maxEnergy": 100,
         "fish": {
           "teri": 0,
           "mujair": 0,
           "lele": 0,
-          "nila": 0
+          "nila": 1
         },
         "items": {
           "cacing": 0,
-          "pelet": 2
+          "pelet": 1
         },
         "parts": {
           "serat": 1
         },
         "rod": "bambu",
-        "rodDur": 11,
+        "rodDur": 10,
         "location": "sungai",
         "lastEnergy": 1796358176481,
         "limited": {},
-        "tokenSaataa": 22,
+        "tokenSaataa": 24,
         "stats": {
-          "catches": 11,
+          "catches": 12,
           "fails": 2,
           "sold": 11,
           "soldCoins": 1721,
-          "tokenEarned": 22,
+          "tokenEarned": 24,
           "failStreak": 0,
           "byRarity": {
-            "common": 11
+            "common": 12
           },
           "byFish": {
             "teri": 3,
             "mujair": 3,
             "lele": 1,
-            "nila": 4
+            "nila": 5
           }
         },
-        "fishRecords": [],
+        "fishRecords": [
+          {
+            "id": "nila",
+            "weight": 3.83,
+            "genetic": "Bersisik Emas",
+            "mutationId": "sisik_emas",
+            "priceMultiplier": 1.7,
+            "at": 1796358191022
+          }
+        ],
         "story": {
           "done": {
             "joko_bantuan": 1796358097717
@@ -3930,7 +3939,8 @@
           "debt": 0,
           "debtNpc": "Paman Joko"
         }
-      }
+      },
+      "limit_exhausted_notified_for": 1796386716159
     },
     "6281563426380@s.whatsapp.net": {
       "uid": 100044,
@@ -4981,7 +4991,7 @@
         "qris": 1,
         "allin": 1,
         "playselect": 573,
-        "mancing": 178,
+        "mancing": 179,
         "tebakkimia": 2,
         "tokoikan": 62,
         "cek": 11,
@@ -5165,8 +5175,8 @@
           "last": 1795646991341
         },
         "6285655551095@s.whatsapp.net": {
-          "count": 42,
-          "last": 1796358182695
+          "count": 43,
+          "last": 1796358191022
         },
         "6283824953390@s.whatsapp.net": {
           "count": 11,
@@ -5194,12 +5204,12 @@
           "chat": 334
         },
         "120363417468883104@g.us": {
-          "count": 53,
-          "last": 1796358182695,
-          "chat": 197
+          "count": 54,
+          "last": 1796358191022,
+          "chat": 198
         }
       },
-      "total_chat": 43331,
+      "total_chat": 43332,
       "since": 1791275792057
     },
     "squads": {},
