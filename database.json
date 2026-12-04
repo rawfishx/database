@@ -3831,8 +3831,8 @@
       "achievements": [
         "mancing_1"
       ],
-      "total_chat": 107,
-      "last_chat": 1796358248206,
+      "total_chat": 108,
+      "last_chat": 1796364595299,
       "hutang": {
         "__bigint__": "0"
       },
@@ -4742,6 +4742,31 @@
       "limit_reset_at": 1796379056780,
       "limit": 15,
       "last_reset": "2026-12-04T10:10:56.780Z"
+    },
+    "6282311030537@s.whatsapp.net": {
+      "uid": 100056,
+      "name": "Player 0537",
+      "registered": true,
+      "registered_at": 1796364595298,
+      "joined_at": 1796364595298,
+      "role": "player",
+      "uang": {
+        "__bigint__": "5000"
+      },
+      "level": {
+        "__bigint__": "1"
+      },
+      "xp": {
+        "__bigint__": "0"
+      },
+      "limit": 15,
+      "limit_reset_at": 1796450995298,
+      "badges": [
+        "🪪 SAATAA Pioneer"
+      ],
+      "active_badge": "🪪 SAATAA Pioneer",
+      "achievements": [],
+      "auto_registered": true
     }
   },
   "global": {
@@ -4893,9 +4918,10 @@
       "68698723348498@lid": "6283175823098@s.whatsapp.net",
       "23278974406841@lid": "6283824953390@s.whatsapp.net",
       "36228804153354@lid": "6283184939215@s.whatsapp.net",
-      "239947592294537@lid": "6281927946471@s.whatsapp.net"
+      "239947592294537@lid": "6281927946471@s.whatsapp.net",
+      "142601822982147@lid": "6282311030537@s.whatsapp.net"
     },
-    "last_uid": 100055,
+    "last_uid": 100056,
     "activity": {
       "commands": {
         "menu": 153,
@@ -5205,11 +5231,11 @@
         },
         "120363417468883104@g.us": {
           "count": 54,
-          "last": 1796358248206,
-          "chat": 203
+          "last": 1796364595299,
+          "chat": 204
         }
       },
-      "total_chat": 43346,
+      "total_chat": 43347,
       "since": 1791275792057
     },
     "squads": {},
